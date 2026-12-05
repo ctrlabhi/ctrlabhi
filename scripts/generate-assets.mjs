@@ -189,7 +189,14 @@ function buildHero() {
   <text x="246" y="114" font-family="${FONT_SANS}" font-size="38" font-weight="800" fill="url(#nameGrad)" filter="url(#softGlow)">Abhishek Kumar</text>
 
   <!-- Subtitle -->
-  <text x="44" y="146" font-family="${FONT_SANS}" font-size="15" font-weight="500" fill="#AAB4CC">Software Engineer | Founder of IntelliCore | Passionate Software Developer from India 🇮🇳</text>
+  <text x="44" y="146" font-family="${FONT_SANS}" font-size="15" font-weight="500" fill="#AAB4CC">Software Engineer | Founder of IntelliCore | Passionate Software Developer from India</text>
+  <!-- Vector India Flag -->
+  <g transform="translate(642, 134)">
+    <rect width="18" height="12" rx="2" fill="#FFFFFF"/>
+    <rect width="18" height="4" rx="1" fill="#FF9933"/>
+    <rect y="8" width="18" height="4" rx="1" fill="#138808"/>
+    <circle cx="9" cy="6" r="1.4" fill="#000080"/>
+  </g>
 
   <!-- Integrated Typing Terminal Strip -->
   <rect x="44" y="160" width="540" height="32" rx="8" fill="#0B1022" stroke="#3B82F6" stroke-opacity="0.45" stroke-width="1"/>
@@ -236,15 +243,18 @@ function buildAboutCard() {
     ['💬', 'Ask Me About:', 'Android, MERN', '#3B82F6'],
     ['🚀', 'Founder of:', 'IntelliCore', '#FFD700'],
     ['📫', 'Reach Me At:', 'ctrlabhishek@gmail.com', '#00E5FF'],
-    ['📍', 'Location:', 'India 🇮🇳', '#F8FAFC'],
+    ['📍', 'Location:', 'India', '#F8FAFC'],
     ['⚡', 'Fun Fact:', "I'm Cool 😎", '#D946EF']
   ];
   const rowsSvg = rows.map(([icon, label, val, col], idx) => {
     const y = 78 + idx * 24;
+    const flagSvg = label === 'Location:'
+      ? `<g transform="translate(244, ${y - 10})"><rect width="18" height="12" rx="2" fill="#FFFFFF"/><rect width="18" height="4" rx="1" fill="#FF9933"/><rect y="8" width="18" height="4" rx="1" fill="#138808"/><circle cx="9" cy="6" r="1.4" fill="#000080"/></g>`
+      : '';
     return `
       <text x="26" y="${y}" font-family="${FONT_SANS}" font-size="13">${icon}</text>
       <text x="50" y="${y}" font-family="${FONT_SANS}" font-size="13" font-weight="600" fill="#AAB4CC">${esc(label)}</text>
-      <text x="206" y="${y}" font-family="${FONT_SANS}" font-size="13" font-weight="700" fill="${col}">${esc(val)}</text>`;
+      <text x="206" y="${y}" font-family="${FONT_SANS}" font-size="13" font-weight="700" fill="${col}">${esc(val)}</text>${flagSvg}`;
   }).join('');
 
   writeSvg('assets/cards/about.svg', `
@@ -424,17 +434,55 @@ function buildTechCards() {
     ['opencv', 'OpenCV', 'CV', '#00E5FF']
   ];
 
+  const techArt = {
+    java: `<path d="M54 27c0 4 10 4 10 0M52 24h13v5a6 6 0 0 1-13 0v-5zm13 1h2a2 2 0 0 1 0 4h-2M56 17c1 2-1 3 0 5M60 17c1 2-1 3 0 5" fill="none" stroke="#F89820" stroke-width="1.6" stroke-linecap="round"/><path d="M51 37h15" stroke="#3B82F6" stroke-width="1.8" stroke-linecap="round"/>`,
+    javascript: `<rect x="46" y="14" width="26" height="26" rx="4" fill="#F7DF1E"/><text x="61" y="34" text-anchor="middle" font-family="${FONT_SANS}" font-size="13" font-weight="900" fill="#080B16">JS</text>`,
+    typescript: `<rect x="46" y="14" width="26" height="26" rx="4" fill="#3178C6"/><text x="59" y="34" text-anchor="middle" font-family="${FONT_SANS}" font-size="13" font-weight="900" fill="#FFFFFF">TS</text>`,
+    python: `<path d="M59 15c-5 0-5 3-5 5v2h6v1H52c-3 0-4 2-4 5s1 5 4 5h2v-3c0-2 2-3 4-3h6c2 0 3-1 3-3v-4c0-3-2-5-8-5z" fill="#3776AB"/><path d="M59 39c5 0 5-3 5-5v-2h-6v-1h8c3 0 4-2 4-5s-1-5-4-5h-2v3c0 2-2 3-4 3h-6c-2 0-3 1-3 3v4c0 3 2 5 8 5z" fill="#FFD43B"/>`,
+    c: `<polygon points="59,14 70,20 70,34 59,40 48,34 48,20" fill="#283593" stroke="#5C6BC0" stroke-width="1.2"/><text x="59" y="32" text-anchor="middle" font-family="${FONT_SANS}" font-size="15" font-weight="900" fill="#FFFFFF">C</text>`,
+    cpp: `<polygon points="59,14 70,20 70,34 59,40 48,34 48,20" fill="#00599C" stroke="#659AD2" stroke-width="1.2"/><text x="59" y="31" text-anchor="middle" font-family="${FONT_SANS}" font-size="11.5" font-weight="900" fill="#FFFFFF">C++</text>`,
+    kotlin: `<polygon points="48,16 70,16 59,27 70,38 48,38" fill="url(#ktG)"/><defs><linearGradient id="ktG" x1="0" y1="1" x2="1" y2="0"><stop offset="0%" stop-color="#0095D5"/><stop offset="50%" stop-color="#7F52FF"/><stop offset="100%" stop-color="#C757BC"/></linearGradient></defs>`,
+    php: `<ellipse cx="59" cy="27" rx="14" ry="9" fill="#777BB4" stroke="#B0B3D6" stroke-width="1"/><text x="59" y="31" text-anchor="middle" font-family="${FONT_SANS}" font-size="10.5" font-weight="900" fill="#FFFFFF">php</text>`,
+    nim: `<path d="M47 32l4-10 8 5 8-5 4 10-12 4z" fill="#FFE953"/>`,
+    html5: `<polygon points="49,15 69,15 67,36 59,39 51,36" fill="#E34F26"/><text x="59" y="31" text-anchor="middle" font-family="${FONT_SANS}" font-size="12" font-weight="900" fill="#FFFFFF">5</text>`,
+    css3: `<polygon points="49,15 69,15 67,36 59,39 51,36" fill="#1572B6"/><text x="59" y="31" text-anchor="middle" font-family="${FONT_SANS}" font-size="12" font-weight="900" fill="#FFFFFF">3</text>`,
+    react: `<circle cx="59" cy="27" r="2.6" fill="#61DAFB"/><ellipse cx="59" cy="27" rx="12" ry="4.5" fill="none" stroke="#61DAFB" stroke-width="1.4"/><ellipse cx="59" cy="27" rx="12" ry="4.5" fill="none" stroke="#61DAFB" stroke-width="1.4" transform="rotate(60 59 27)"/><ellipse cx="59" cy="27" rx="12" ry="4.5" fill="none" stroke="#61DAFB" stroke-width="1.4" transform="rotate(120 59 27)"/>`,
+    angular: `<polygon points="59,14 70,18 68,34 59,39 50,34 48,18" fill="#DD0031"/><path d="M59 18l-6 14h2.5l1.2-3h4.6l1.2 3H65l-6-14zm0 5l1.6 4h-3.2L59 23z" fill="#FFFFFF"/>`,
+    angularjs: `<polygon points="59,14 70,18 68,34 59,39 50,34 48,18" fill="#E23237"/><text x="59" y="32" text-anchor="middle" font-family="${FONT_SANS}" font-size="12" font-weight="900" fill="#FFFFFF">A</text>`,
+    d3js: `<circle cx="54" cy="27" r="7" fill="none" stroke="#F9A03C" stroke-width="2.4"/><path d="M61 20a7 7 0 0 1 0 14" fill="none" stroke="#F68E4E" stroke-width="2.4"/>`,
+    canvasjs: `<rect x="47" y="17" width="24" height="20" rx="3" fill="#080B16" stroke="#00E5FF" stroke-width="1.3"/><path d="M51 33v-6m5 6V23m5 10v-8m5 8V21" stroke="#00E5FF" stroke-width="2.2" stroke-linecap="round"/>`,
+    nodejs: `<polygon points="59,14 70,20 70,34 59,40 48,34 48,20" fill="#339933"/><text x="59" y="31" text-anchor="middle" font-family="${FONT_SANS}" font-size="10.5" font-weight="900" fill="#FFFFFF">JS</text>`,
+    express: `<text x="59" y="32" text-anchor="middle" font-family="${FONT_SANS}" font-size="17" font-weight="700" fill="#F8FAFC">ex</text>`,
+    android: `<path d="M50 25a9 9 0 0 1 18 0z" fill="#3DDC84"/><path d="M53 17l-2-3m14 3l2-3" stroke="#3DDC84" stroke-width="1.5" stroke-linecap="round"/><rect x="50" y="26" width="18" height="10" rx="2" fill="#3DDC84"/><circle cx="55" cy="22" r="1.2" fill="#080B16"/><circle cx="63" cy="22" r="1.2" fill="#080B16"/>`,
+    flutter: `<polygon points="59,14 48,25 52,29 66,14" fill="#54C5F8"/><polygon points="59,25 53,31 59,37 66,37 60,31 66,25" fill="#01579B"/>`,
+    reactnative: `<circle cx="59" cy="27" r="2.6" fill="#61DAFB"/><ellipse cx="59" cy="27" rx="12" ry="4.5" fill="none" stroke="#61DAFB" stroke-width="1.4"/><ellipse cx="59" cy="27" rx="12" ry="4.5" fill="none" stroke="#61DAFB" stroke-width="1.4" transform="rotate(60 59 27)"/><ellipse cx="59" cy="27" rx="12" ry="4.5" fill="none" stroke="#61DAFB" stroke-width="1.4" transform="rotate(120 59 27)"/>`,
+    nativescript: `<circle cx="59" cy="27" r="11" fill="#3655FF"/><path d="M54 33V21l10 12V21" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>`,
+    mongodb: `<path d="M59 14c4 5 6 10 6 15 0 4-2 7-6 9-4-2-6-5-6-9 0-5 2-10 6-15z" fill="#47A248"/><line x1="59" y1="22" x2="59" y2="39" stroke="#C8E6C9" stroke-width="1.4"/>`,
+    mysql: `<path d="M48 31c3-8 10-13 18-11-3 2-5 5-5 8 3 1 6 3 8 6-4-1-8 0-11 2-3-2-6-3-10-5z" fill="none" stroke="#00E5FF" stroke-width="1.8" stroke-linejoin="round"/>`,
+    mssql: `<ellipse cx="59" cy="20" rx="10" ry="3.5" fill="#CC2927"/><path d="M49 20v13c0 2 4.5 3.5 10 3.5s10-1.5 10-3.5V20" fill="none" stroke="#EF5350" stroke-width="1.8"/><path d="M49 26.5c0 2 4.5 3.5 10 3.5s10-1.5 10-3.5" fill="none" stroke="#EF5350" stroke-width="1.5"/>`,
+    oracle: `<rect x="46" y="21" width="26" height="12" rx="6" fill="none" stroke="#F80000" stroke-width="3"/>`,
+    realm: `<circle cx="59" cy="27" r="11" fill="#F25192"/><path d="M51 28c4-4 12-4 16 0M53 32c3-3 9-3 12 0" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round"/>`,
+    aws: `<text x="59" y="29" text-anchor="middle" font-family="${FONT_SANS}" font-size="13" font-weight="900" fill="#FFFFFF">aws</text><path d="M48 34c7 4 15 4 22 0" fill="none" stroke="#FF9900" stroke-width="2" stroke-linecap="round"/>`,
+    azure: `<polygon points="57,15 48,36 56,36 61,24" fill="#3CCBF4"/><polygon points="58,19 63,31 54,36 70,36" fill="#0078D4"/>`,
+    git: `<polygon points="59,14 72,27 59,40 46,27" fill="#F05032"/><circle cx="59" cy="23" r="2" fill="#FFFFFF"/><circle cx="59" cy="31" r="2" fill="#FFFFFF"/><circle cx="64" cy="27" r="2" fill="#FFFFFF"/><path d="M59 23v8m0-6l5 2" stroke="#FFFFFF" stroke-width="1.5"/>`,
+    github: `<path transform="translate(47, 15)" fill="#A855F7" d="M12 2C6.48 2 2 6.58 2 12.26c0 4.5 2.87 8.32 6.84 9.67.5.1.68-.22.68-.48 0-.24-.01-1.02-.01-1.85-2.78.62-3.37-1.2-3.37-1.2-.46-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.9 1.56 2.35 1.11 2.92.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.08 0-1.12.39-2.04 1.03-2.76-.1-.26-.45-1.3.1-2.71 0 0 .84-.27 2.75 1.05A9.3 9.3 0 0 1 12 6.84c.85 0 1.7.12 2.5.34 1.9-1.32 2.74-1.05 2.74-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.64 1.03 2.76 0 3.95-2.34 4.82-4.57 5.07.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.59.69.49A10.26 10.26 0 0 0 22 12.26C22 6.58 17.52 2 12 2z"/>`,
+    docker: `<rect x="49" y="22" width="4" height="4" fill="#2496ED"/><rect x="54" y="22" width="4" height="4" fill="#2496ED"/><rect x="59" y="22" width="4" height="4" fill="#2496ED"/><rect x="54" y="17" width="4" height="4" fill="#2496ED"/><path d="M46 28h25c0 6-5 10-12.5 10S46 34 46 28z" fill="#2496ED"/>`,
+    firebase: `<polygon points="51,34 54,16 61,24" fill="#FFA000"/><polygon points="51,34 64,20 67,34 59,39" fill="#FFCA28"/>`,
+    pandas: `<rect x="50" y="16" width="3" height="10" fill="#E2E8F0"/><rect x="50" y="29" width="3" height="9" fill="#E2E8F0"/><rect x="56" y="18" width="3" height="14" fill="#FFCA00"/><rect x="62" y="16" width="3" height="22" fill="#E70488"/><rect x="68" y="20" width="3" height="10" fill="#E2E8F0"/>`,
+    opencv: `<circle cx="59" cy="19" r="5" fill="none" stroke="#FF3B30" stroke-width="3"/><circle cx="52" cy="32" r="5" fill="none" stroke="#34C759" stroke-width="3"/><circle cx="66" cy="32" r="5" fill="none" stroke="#007AFF" stroke-width="3"/>`
+  };
+
   techs.forEach(([id, name, badge, color], idx) => {
     const delay = ((idx % 7) * 0.45).toFixed(2);
     const fs = badge.length >= 3 ? 11.5 : 14;
+    const art = techArt[id] || `<text x="59" y="32" text-anchor="middle" font-family="${FONT_MONO}" font-size="${fs}" font-weight="800" fill="${color}">${esc(badge)}</text>`;
     writeSvg(`assets/icons/tech-${id}.svg`, `
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 118 78" width="118" height="78" role="img" aria-label="${esc(name)}">
   <rect x="1" y="1" width="116" height="76" rx="12" fill="#11162B" stroke="${color}" stroke-opacity="0.55" stroke-width="1.3">
     <animate attributeName="stroke-opacity" values="0.38;0.95;0.38" dur="3.8s" begin="${delay}s" repeatCount="indefinite"/>
   </rect>
-  <rect x="41" y="11" width="36" height="32" rx="8" fill="#080B16" stroke="${color}" stroke-opacity="0.55" stroke-width="1.1"/>
-  <text x="59" y="32" text-anchor="middle" font-family="${FONT_MONO}" font-size="${fs}" font-weight="800" fill="${color}">${esc(badge)}</text>
-  <text x="59" y="62" text-anchor="middle" font-family="${FONT_SANS}" font-size="11.5" font-weight="700" fill="#F8FAFC">${esc(name)}</text>
+  ${art}
+  <text x="59" y="63" text-anchor="middle" font-family="${FONT_SANS}" font-size="11.5" font-weight="700" fill="#F8FAFC">${esc(name)}</text>
 </svg>`);
   });
 }

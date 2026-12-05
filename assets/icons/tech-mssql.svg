@@ -2,7 +2,6 @@
   <rect x="1" y="1" width="116" height="76" rx="12" fill="#11162B" stroke="#CC2927" stroke-opacity="0.55" stroke-width="1.3">
     <animate attributeName="stroke-opacity" values="0.38;0.95;0.38" dur="3.8s" begin="1.35s" repeatCount="indefinite"/>
   </rect>
-  <rect x="41" y="11" width="36" height="32" rx="8" fill="#080B16" stroke="#CC2927" stroke-opacity="0.55" stroke-width="1.1"/>
-  <text x="59" y="32" text-anchor="middle" font-family="'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" font-size="14" font-weight="800" fill="#CC2927">MS</text>
-  <text x="59" y="62" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#F8FAFC">MSSQL</text>
+  <ellipse cx="59" cy="20" rx="10" ry="3.5" fill="#CC2927"/><path d="M49 20v13c0 2 4.5 3.5 10 3.5s10-1.5 10-3.5V20" fill="none" stroke="#EF5350" stroke-width="1.8"/><path d="M49 26.5c0 2 4.5 3.5 10 3.5s10-1.5 10-3.5" fill="none" stroke="#EF5350" stroke-width="1.5"/>
+  <text x="59" y="63" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#F8FAFC">MSSQL</text>
 </svg>

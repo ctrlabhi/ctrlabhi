@@ -2,7 +2,6 @@
   <rect x="1" y="1" width="116" height="76" rx="12" fill="#11162B" stroke="#61DAFB" stroke-opacity="0.55" stroke-width="1.3">
     <animate attributeName="stroke-opacity" values="0.38;0.95;0.38" dur="3.8s" begin="2.70s" repeatCount="indefinite"/>
   </rect>
-  <rect x="41" y="11" width="36" height="32" rx="8" fill="#080B16" stroke="#61DAFB" stroke-opacity="0.55" stroke-width="1.1"/>
-  <text x="59" y="32" text-anchor="middle" font-family="'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" font-size="14" font-weight="800" fill="#61DAFB">RN</text>
-  <text x="59" y="62" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#F8FAFC">React Native</text>
+  <circle cx="59" cy="27" r="2.6" fill="#61DAFB"/><ellipse cx="59" cy="27" rx="12" ry="4.5" fill="none" stroke="#61DAFB" stroke-width="1.4"/><ellipse cx="59" cy="27" rx="12" ry="4.5" fill="none" stroke="#61DAFB" stroke-width="1.4" transform="rotate(60 59 27)"/><ellipse cx="59" cy="27" rx="12" ry="4.5" fill="none" stroke="#61DAFB" stroke-width="1.4" transform="rotate(120 59 27)"/>
+  <text x="59" y="63" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#F8FAFC">React Native</text>
 </svg>

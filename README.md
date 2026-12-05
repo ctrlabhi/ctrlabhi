@@ -10,25 +10,25 @@
 
 <table>
   <tr>
-    <td width="52%" valign="top">
+    <td width="51%" valign="top">
       <a href="mailto:ctrlabhishek@gmail.com">
         <img src="assets/cards/about.svg" alt="About Abhishek Kumar — Software Engineer and Founder of IntelliCore" width="100%" />
       </a>
     </td>
-    <td width="48%" valign="top">
+    <td width="49%" valign="top">
       <p align="center">
         <img src="assets/cards/connect-header.svg" alt="Connect with me" width="100%" />
       </p>
       <p align="center">
-        <a href="https://github.com/ctrlabhi" target="_blank" rel="noopener noreferrer"><img src="assets/icons/social-github.svg" alt="GitHub — ctrlabhi" width="94" /></a>
-        <a href="https://www.linkedin.com/in/ctrlabhi" target="_blank" rel="noopener noreferrer"><img src="assets/icons/social-linkedin.svg" alt="LinkedIn — ctrlabhi" width="94" /></a>
-        <a href="https://twitter.com/ctrlabhi" target="_blank" rel="noopener noreferrer"><img src="assets/icons/social-twitter.svg" alt="Twitter / X — ctrlabhi" width="94" /></a>
-        <a href="https://fb.com/ctrlabhi" target="_blank" rel="noopener noreferrer"><img src="assets/icons/social-facebook.svg" alt="Facebook — ctrlabhi" width="94" /></a>
+        <a href="https://github.com/ctrlabhi" target="_blank" rel="noopener noreferrer"><img src="assets/icons/social-github.svg" alt="GitHub — ctrlabhi" width="76" /></a>
+        <a href="https://www.linkedin.com/in/ctrlabhi" target="_blank" rel="noopener noreferrer"><img src="assets/icons/social-linkedin.svg" alt="LinkedIn — ctrlabhi" width="76" /></a>
+        <a href="https://twitter.com/ctrlabhi" target="_blank" rel="noopener noreferrer"><img src="assets/icons/social-twitter.svg" alt="Twitter / X — ctrlabhi" width="76" /></a>
+        <a href="https://fb.com/ctrlabhi" target="_blank" rel="noopener noreferrer"><img src="assets/icons/social-facebook.svg" alt="Facebook — ctrlabhi" width="76" /></a>
         <br />
-        <a href="https://instagram.com/ctrlabhii" target="_blank" rel="noopener noreferrer"><img src="assets/icons/social-instagram.svg" alt="Instagram — ctrlabhii" width="94" /></a>
-        <a href="https://www.leetcode.com/ctrlabhi" target="_blank" rel="noopener noreferrer"><img src="assets/icons/social-leetcode.svg" alt="LeetCode — ctrlabhi" width="94" /></a>
-        <a href="https://ctrlabhi.netlify.app" target="_blank" rel="noopener noreferrer"><img src="assets/icons/social-portfolio.svg" alt="Portfolio — ctrlabhi.netlify.app" width="94" /></a>
-        <a href="mailto:ctrlabhishek@gmail.com"><img src="assets/icons/social-email.svg" alt="Email — ctrlabhishek@gmail.com" width="94" /></a>
+        <a href="https://instagram.com/ctrlabhii" target="_blank" rel="noopener noreferrer"><img src="assets/icons/social-instagram.svg" alt="Instagram — ctrlabhii" width="76" /></a>
+        <a href="https://www.leetcode.com/ctrlabhi" target="_blank" rel="noopener noreferrer"><img src="assets/icons/social-leetcode.svg" alt="LeetCode — ctrlabhi" width="76" /></a>
+        <a href="https://ctrlabhi.netlify.app" target="_blank" rel="noopener noreferrer"><img src="assets/icons/social-portfolio.svg" alt="Portfolio — ctrlabhi.netlify.app" width="76" /></a>
+        <a href="mailto:ctrlabhishek@gmail.com"><img src="assets/icons/social-email.svg" alt="Email — ctrlabhishek@gmail.com" width="76" /></a>
       </p>
     </td>
   </tr>
@@ -43,47 +43,47 @@
 ### 🛠️ Languages & Tools
 
 <p align="center">
-  <a href="https://www.java.com" target="_blank" rel="noopener noreferrer"><img src="assets/icons/tech-java.svg" alt="Java" width="92" /></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noopener noreferrer"><img src="assets/icons/tech-javascript.svg" alt="JavaScript" width="92" /></a>
-  <a href="https://www.typescriptlang.org/" target="_blank" rel="noopener noreferrer"><img src="assets/icons/tech-typescript.svg" alt="TypeScript" width="92" /></a>
-  <a href="https://www.python.org" target="_blank" rel="noopener noreferrer"><img src="assets/icons/tech-python.svg" alt="Python" width="92" /></a>
-  <a href="https://www.cprogramming.com/" target="_blank" rel="noopener noreferrer"><img src="assets/icons/tech-c.svg" alt="C" width="92" /></a>
-  <a href="https://isocpp.org/" target="_blank" rel="noopener noreferrer"><img src="assets/icons/tech-cpp.svg" alt="C++" width="92" /></a>
-  <a href="https://kotlinlang.org" target="_blank" rel="noopener noreferrer"><img src="assets/icons/tech-kotlin.svg" alt="Kotlin" width="92" /></a>
-  <a href="https://www.php.net" target="_blank" rel="noopener noreferrer"><img src="assets/icons/tech-php.svg" alt="PHP" width="92" /></a>
-  <a href="https://nim-lang.org/" target="_blank" rel="noopener noreferrer"><img src="assets/icons/tech-nim.svg" alt="Nim" width="92" /></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener noreferrer"><img src="assets/icons/tech-html5.svg" alt="HTML5" width="92" /></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" rel="noopener noreferrer"><img src="assets/icons/tech-css3.svg" alt="CSS3" width="92" /></a>
-  <a href="https://react.dev/" target="_blank" rel="noopener noreferrer"><img src="assets/icons/tech-react.svg" alt="React" width="92" /></a>
-  <a href="https://angular.dev/" target="_blank" rel="noopener noreferrer"><img src="assets/icons/tech-angular.svg" alt="Angular" width="92" /></a>
-  <a href="https://angularjs.org/" target="_blank" rel="noopener noreferrer"><img src="assets/icons/tech-angularjs.svg" alt="AngularJS" width="92" /></a>
-  <a href="https://d3js.org/" target="_blank" rel="noopener noreferrer"><img src="assets/icons/tech-d3js.svg" alt="D3.js" width="92" /></a>
-  <a href="https://canvasjs.com/" target="_blank" rel="noopener noreferrer"><img src="assets/icons/tech-canvasjs.svg" alt="CanvasJS" width="92" /></a>
-  <a href="https://nodejs.org/" target="_blank" rel="noopener noreferrer"><img src="assets/icons/tech-nodejs.svg" alt="Node.js" width="92" /></a>
-  <a href="https://expressjs.com/" target="_blank" rel="noopener noreferrer"><img src="assets/icons/tech-express.svg" alt="Express.js" width="92" /></a>
-  <a href="https://developer.android.com" target="_blank" rel="noopener noreferrer"><img src="assets/icons/tech-android.svg" alt="Android" width="92" /></a>
-  <a href="https://flutter.dev" target="_blank" rel="noopener noreferrer"><img src="assets/icons/tech-flutter.svg" alt="Flutter" width="92" /></a>
-  <a href="https://reactnative.dev/" target="_blank" rel="noopener noreferrer"><img src="assets/icons/tech-reactnative.svg" alt="React Native" width="92" /></a>
-  <a href="https://nativescript.org/" target="_blank" rel="noopener noreferrer"><img src="assets/icons/tech-nativescript.svg" alt="NativeScript" width="92" /></a>
-  <a href="https://www.mongodb.com/" target="_blank" rel="noopener noreferrer"><img src="assets/icons/tech-mongodb.svg" alt="MongoDB" width="92" /></a>
-  <a href="https://www.mysql.com/" target="_blank" rel="noopener noreferrer"><img src="assets/icons/tech-mysql.svg" alt="MySQL" width="92" /></a>
-  <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noopener noreferrer"><img src="assets/icons/tech-mssql.svg" alt="Microsoft SQL Server" width="92" /></a>
-  <a href="https://www.oracle.com/" target="_blank" rel="noopener noreferrer"><img src="assets/icons/tech-oracle.svg" alt="Oracle" width="92" /></a>
-  <a href="https://realm.io/" target="_blank" rel="noopener noreferrer"><img src="assets/icons/tech-realm.svg" alt="Realm" width="92" /></a>
-  <a href="https://aws.amazon.com" target="_blank" rel="noopener noreferrer"><img src="assets/icons/tech-aws.svg" alt="AWS" width="92" /></a>
-  <a href="https://azure.microsoft.com/" target="_blank" rel="noopener noreferrer"><img src="assets/icons/tech-azure.svg" alt="Microsoft Azure" width="92" /></a>
-  <a href="https://git-scm.com/" target="_blank" rel="noopener noreferrer"><img src="assets/icons/tech-git.svg" alt="Git" width="92" /></a>
-  <a href="https://github.com/ctrlabhi" target="_blank" rel="noopener noreferrer"><img src="assets/icons/tech-github.svg" alt="GitHub" width="92" /></a>
-  <a href="https://www.docker.com/" target="_blank" rel="noopener noreferrer"><img src="assets/icons/tech-docker.svg" alt="Docker" width="92" /></a>
-  <a href="https://firebase.google.com/" target="_blank" rel="noopener noreferrer"><img src="assets/icons/tech-firebase.svg" alt="Firebase" width="92" /></a>
-  <a href="https://pandas.pydata.org/" target="_blank" rel="noopener noreferrer"><img src="assets/icons/tech-pandas.svg" alt="Pandas" width="92" /></a>
-  <a href="https://opencv.org/" target="_blank" rel="noopener noreferrer"><img src="assets/icons/tech-opencv.svg" alt="OpenCV" width="92" /></a>
+  <a href="https://www.java.com" target="_blank" rel="noopener noreferrer"><img src="assets/icons/tech-java.svg" alt="Java" width="104" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noopener noreferrer"><img src="assets/icons/tech-javascript.svg" alt="JavaScript" width="104" /></a>
+  <a href="https://www.typescriptlang.org/" target="_blank" rel="noopener noreferrer"><img src="assets/icons/tech-typescript.svg" alt="TypeScript" width="104" /></a>
+  <a href="https://www.python.org" target="_blank" rel="noopener noreferrer"><img src="assets/icons/tech-python.svg" alt="Python" width="104" /></a>
+  <a href="https://www.cprogramming.com/" target="_blank" rel="noopener noreferrer"><img src="assets/icons/tech-c.svg" alt="C" width="104" /></a>
+  <a href="https://isocpp.org/" target="_blank" rel="noopener noreferrer"><img src="assets/icons/tech-cpp.svg" alt="C++" width="104" /></a>
+  <a href="https://kotlinlang.org" target="_blank" rel="noopener noreferrer"><img src="assets/icons/tech-kotlin.svg" alt="Kotlin" width="104" /></a>
+  <a href="https://www.php.net" target="_blank" rel="noopener noreferrer"><img src="assets/icons/tech-php.svg" alt="PHP" width="104" /></a>
+  <a href="https://nim-lang.org/" target="_blank" rel="noopener noreferrer"><img src="assets/icons/tech-nim.svg" alt="Nim" width="104" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener noreferrer"><img src="assets/icons/tech-html5.svg" alt="HTML5" width="104" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" rel="noopener noreferrer"><img src="assets/icons/tech-css3.svg" alt="CSS3" width="104" /></a>
+  <a href="https://react.dev/" target="_blank" rel="noopener noreferrer"><img src="assets/icons/tech-react.svg" alt="React" width="104" /></a>
+  <a href="https://angular.dev/" target="_blank" rel="noopener noreferrer"><img src="assets/icons/tech-angular.svg" alt="Angular" width="104" /></a>
+  <a href="https://angularjs.org/" target="_blank" rel="noopener noreferrer"><img src="assets/icons/tech-angularjs.svg" alt="AngularJS" width="104" /></a>
+  <a href="https://d3js.org/" target="_blank" rel="noopener noreferrer"><img src="assets/icons/tech-d3js.svg" alt="D3.js" width="104" /></a>
+  <a href="https://canvasjs.com/" target="_blank" rel="noopener noreferrer"><img src="assets/icons/tech-canvasjs.svg" alt="CanvasJS" width="104" /></a>
+  <a href="https://nodejs.org/" target="_blank" rel="noopener noreferrer"><img src="assets/icons/tech-nodejs.svg" alt="Node.js" width="104" /></a>
+  <a href="https://expressjs.com/" target="_blank" rel="noopener noreferrer"><img src="assets/icons/tech-express.svg" alt="Express.js" width="104" /></a>
+  <a href="https://developer.android.com" target="_blank" rel="noopener noreferrer"><img src="assets/icons/tech-android.svg" alt="Android" width="104" /></a>
+  <a href="https://flutter.dev" target="_blank" rel="noopener noreferrer"><img src="assets/icons/tech-flutter.svg" alt="Flutter" width="104" /></a>
+  <a href="https://reactnative.dev/" target="_blank" rel="noopener noreferrer"><img src="assets/icons/tech-reactnative.svg" alt="React Native" width="104" /></a>
+  <a href="https://nativescript.org/" target="_blank" rel="noopener noreferrer"><img src="assets/icons/tech-nativescript.svg" alt="NativeScript" width="104" /></a>
+  <a href="https://www.mongodb.com/" target="_blank" rel="noopener noreferrer"><img src="assets/icons/tech-mongodb.svg" alt="MongoDB" width="104" /></a>
+  <a href="https://www.mysql.com/" target="_blank" rel="noopener noreferrer"><img src="assets/icons/tech-mysql.svg" alt="MySQL" width="104" /></a>
+  <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noopener noreferrer"><img src="assets/icons/tech-mssql.svg" alt="Microsoft SQL Server" width="104" /></a>
+  <a href="https://www.oracle.com/" target="_blank" rel="noopener noreferrer"><img src="assets/icons/tech-oracle.svg" alt="Oracle" width="104" /></a>
+  <a href="https://realm.io/" target="_blank" rel="noopener noreferrer"><img src="assets/icons/tech-realm.svg" alt="Realm" width="104" /></a>
+  <a href="https://aws.amazon.com" target="_blank" rel="noopener noreferrer"><img src="assets/icons/tech-aws.svg" alt="AWS" width="104" /></a>
+  <a href="https://azure.microsoft.com/" target="_blank" rel="noopener noreferrer"><img src="assets/icons/tech-azure.svg" alt="Microsoft Azure" width="104" /></a>
+  <a href="https://git-scm.com/" target="_blank" rel="noopener noreferrer"><img src="assets/icons/tech-git.svg" alt="Git" width="104" /></a>
+  <a href="https://github.com/ctrlabhi" target="_blank" rel="noopener noreferrer"><img src="assets/icons/tech-github.svg" alt="GitHub" width="104" /></a>
+  <a href="https://www.docker.com/" target="_blank" rel="noopener noreferrer"><img src="assets/icons/tech-docker.svg" alt="Docker" width="104" /></a>
+  <a href="https://firebase.google.com/" target="_blank" rel="noopener noreferrer"><img src="assets/icons/tech-firebase.svg" alt="Firebase" width="104" /></a>
+  <a href="https://pandas.pydata.org/" target="_blank" rel="noopener noreferrer"><img src="assets/icons/tech-pandas.svg" alt="Pandas" width="104" /></a>
+  <a href="https://opencv.org/" target="_blank" rel="noopener noreferrer"><img src="assets/icons/tech-opencv.svg" alt="OpenCV" width="104" /></a>
 </p>
 
 <p align="center">
-  <img src="assets/cards/top-languages.svg" alt="Top Languages on GitHub" width="275" />
-  <img src="assets/cards/github-stats.svg" alt="GitHub Statistics for ctrlabhi" width="296" />
-  <img src="assets/cards/streak.svg" alt="Contribution Streak Stats for ctrlabhi" width="275" />
+  <img src="assets/cards/top-languages.svg" alt="Top Languages on GitHub" width="31%" />
+  <img src="assets/cards/github-stats.svg" alt="GitHub Statistics for ctrlabhi" width="34%" />
+  <img src="assets/cards/streak.svg" alt="Contribution Streak Stats for ctrlabhi" width="31%" />
 </p>
 
 ### 🐍 Animated Contribution Activity
@@ -103,12 +103,12 @@
 ### 🚀 Featured Projects
 
 <p align="center">
-  <a href="https://github.com/ctrlabhi/IntelliCore" target="_blank" rel="noopener noreferrer"><img src="assets/projects/intellicore.svg" alt="IntelliCore Repository" width="280" /></a>
-  <a href="https://github.com/ctrlabhi/E-commerce" target="_blank" rel="noopener noreferrer"><img src="assets/projects/e-commerce.svg" alt="E-commerce Flutter App Repository" width="280" /></a>
-  <a href="https://github.com/ctrlabhi/Quiz-App" target="_blank" rel="noopener noreferrer"><img src="assets/projects/quiz-app.svg" alt="Quiz-App Repository" width="280" /></a>
-  <a href="https://github.com/ctrlabhi/Portfolio" target="_blank" rel="noopener noreferrer"><img src="assets/projects/portfolio.svg" alt="Portfolio Repository" width="280" /></a>
-  <a href="https://github.com/ctrlabhi/Akshat-Art-Website" target="_blank" rel="noopener noreferrer"><img src="assets/projects/akshat-art-website.svg" alt="Akshat-Art-Website Repository" width="280" /></a>
-  <a href="https://github.com/ctrlabhi/Deribit-Using-CPP" target="_blank" rel="noopener noreferrer"><img src="assets/projects/deribit-using-cpp.svg" alt="Deribit-Using-CPP Repository" width="280" /></a>
+  <a href="https://github.com/ctrlabhi/IntelliCore" target="_blank" rel="noopener noreferrer"><img src="assets/projects/intellicore.svg" alt="IntelliCore Repository" width="32%" /></a>
+  <a href="https://github.com/ctrlabhi/E-commerce" target="_blank" rel="noopener noreferrer"><img src="assets/projects/e-commerce.svg" alt="E-commerce Flutter App Repository" width="32%" /></a>
+  <a href="https://github.com/ctrlabhi/Quiz-App" target="_blank" rel="noopener noreferrer"><img src="assets/projects/quiz-app.svg" alt="Quiz-App Repository" width="32%" /></a>
+  <a href="https://github.com/ctrlabhi/Portfolio" target="_blank" rel="noopener noreferrer"><img src="assets/projects/portfolio.svg" alt="Portfolio Repository" width="32%" /></a>
+  <a href="https://github.com/ctrlabhi/Akshat-Art-Website" target="_blank" rel="noopener noreferrer"><img src="assets/projects/akshat-art-website.svg" alt="Akshat-Art-Website Repository" width="32%" /></a>
+  <a href="https://github.com/ctrlabhi/Deribit-Using-CPP" target="_blank" rel="noopener noreferrer"><img src="assets/projects/deribit-using-cpp.svg" alt="Deribit-Using-CPP Repository" width="32%" /></a>
 </p>
 
 <p align="center">

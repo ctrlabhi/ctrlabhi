@@ -2,7 +2,6 @@
   <rect x="1" y="1" width="116" height="76" rx="12" fill="#11162B" stroke="#1572B6" stroke-opacity="0.55" stroke-width="1.3">
     <animate attributeName="stroke-opacity" values="0.38;0.95;0.38" dur="3.8s" begin="1.35s" repeatCount="indefinite"/>
   </rect>
-  <rect x="41" y="11" width="36" height="32" rx="8" fill="#080B16" stroke="#1572B6" stroke-opacity="0.55" stroke-width="1.1"/>
-  <text x="59" y="32" text-anchor="middle" font-family="'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" font-size="14" font-weight="800" fill="#1572B6">C3</text>
-  <text x="59" y="62" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#F8FAFC">CSS3</text>
+  <polygon points="49,15 69,15 67,36 59,39 51,36" fill="#1572B6"/><text x="59" y="31" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="900" fill="#FFFFFF">3</text>
+  <text x="59" y="63" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#F8FAFC">CSS3</text>
 </svg>

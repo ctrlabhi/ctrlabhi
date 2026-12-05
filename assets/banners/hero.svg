@@ -117,7 +117,14 @@
   <text x="246" y="114" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" fill="url(#nameGrad)" filter="url(#softGlow)">Abhishek Kumar</text>
 
   <!-- Subtitle -->
-  <text x="44" y="146" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="500" fill="#AAB4CC">Software Engineer | Founder of IntelliCore | Passionate Software Developer from India 🇮🇳</text>
+  <text x="44" y="146" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="500" fill="#AAB4CC">Software Engineer | Founder of IntelliCore | Passionate Software Developer from India</text>
+  <!-- Vector India Flag -->
+  <g transform="translate(642, 134)">
+    <rect width="18" height="12" rx="2" fill="#FFFFFF"/>
+    <rect width="18" height="4" rx="1" fill="#FF9933"/>
+    <rect y="8" width="18" height="4" rx="1" fill="#138808"/>
+    <circle cx="9" cy="6" r="1.4" fill="#000080"/>
+  </g>
 
   <!-- Integrated Typing Terminal Strip -->
   <rect x="44" y="160" width="540" height="32" rx="8" fill="#0B1022" stroke="#3B82F6" stroke-opacity="0.45" stroke-width="1"/>

@@ -2,7 +2,6 @@
   <rect x="1" y="1" width="116" height="76" rx="12" fill="#11162B" stroke="#F80000" stroke-opacity="0.55" stroke-width="1.3">
     <animate attributeName="stroke-opacity" values="0.38;0.95;0.38" dur="3.8s" begin="1.80s" repeatCount="indefinite"/>
   </rect>
-  <rect x="41" y="11" width="36" height="32" rx="8" fill="#080B16" stroke="#F80000" stroke-opacity="0.55" stroke-width="1.1"/>
-  <text x="59" y="32" text-anchor="middle" font-family="'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" font-size="14" font-weight="800" fill="#F80000">OR</text>
-  <text x="59" y="62" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#F8FAFC">Oracle</text>
+  <rect x="46" y="21" width="26" height="12" rx="6" fill="none" stroke="#F80000" stroke-width="3"/>
+  <text x="59" y="63" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#F8FAFC">Oracle</text>
 </svg>
