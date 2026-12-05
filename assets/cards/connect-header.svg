@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 54" width="540" height="54" role="img" aria-label="Connect with me">
+  <defs>
+    <linearGradient id="chBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="538" height="52" rx="14" fill="#11162B" stroke="url(#chBorder)" stroke-width="1.5"/>
+  <text x="22" y="34" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#F8FAFC">🔗 Connect with me</text>
+  <text x="518" y="33" text-anchor="end" font-family="'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" font-size="11" font-weight="600" fill="#00E5FF">8 Platforms</text>
+</svg>

@@ -357,17 +357,31 @@ function buildSocialIcons() {
 
   for (const [id, label, color, pathData] of socials) {
     writeSvg(`assets/icons/social-${id}.svg`, `
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 88" width="132" height="88" role="img" aria-label="${esc(label)}">
-  <rect x="1" y="1" width="130" height="86" rx="14" fill="#11162B" stroke="${color}" stroke-width="1.4" stroke-opacity="0.72">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 112 76" width="112" height="76" role="img" aria-label="${esc(label)}">
+  <rect x="1" y="1" width="110" height="74" rx="12" fill="#11162B" stroke="${color}" stroke-width="1.4" stroke-opacity="0.72">
     <animate attributeName="stroke-opacity" values="0.5;1;0.5" dur="3.4s" repeatCount="indefinite"/>
   </rect>
-  <rect x="44" y="14" width="44" height="38" rx="10" fill="#080B16" stroke="${color}" stroke-opacity="0.35" stroke-width="1"/>
-  <g transform="translate(54, 21)">
+  <rect x="37" y="10" width="38" height="34" rx="9" fill="#080B16" stroke="${color}" stroke-opacity="0.4" stroke-width="1"/>
+  <g transform="translate(44, 15)">
     <path d="${pathData}" fill="${color}"/>
   </g>
-  <text x="66" y="72" text-anchor="middle" font-family="${FONT_SANS}" font-size="12.5" font-weight="700" fill="#F8FAFC">${esc(label)}</text>
+  <text x="56" y="62" text-anchor="middle" font-family="${FONT_SANS}" font-size="11.5" font-weight="700" fill="#F8FAFC">${esc(label)}</text>
 </svg>`);
   }
+
+  // Connect With Me compact header banner for the right column
+  writeSvg('assets/cards/connect-header.svg', `
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 54" width="540" height="54" role="img" aria-label="Connect with me">
+  <defs>
+    <linearGradient id="chBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="538" height="52" rx="14" fill="#11162B" stroke="url(#chBorder)" stroke-width="1.5"/>
+  <text x="22" y="34" font-family="${FONT_SANS}" font-size="19" font-weight="800" fill="#F8FAFC">🔗 Connect with me</text>
+  <text x="518" y="33" text-anchor="end" font-family="${FONT_MONO}" font-size="11" font-weight="600" fill="#00E5FF">8 Platforms</text>
+</svg>`);
 }
 
 // 5. TECH CARDS (35 official technologies from existing README + requirements)
