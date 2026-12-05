@@ -54,20 +54,21 @@ function buildHero() {
   ];
   const dur = 21; // 3s per line
   const typingSvg = typingLines.map((line, i) => {
-    const begin = (i * 3).toFixed(1);
     const t0 = (i / typingLines.length).toFixed(4);
-    const t1 = ((i + 0.08) / typingLines.length).toFixed(4);
-    const t2 = ((i + 0.88) / typingLines.length).toFixed(4);
-    const t3 = ((i + 0.98) / typingLines.length).toFixed(4);
-    const values = i === 0
-      ? `0;1;1;0;0`
-      : `0;0;1;1;0;0`;
-    const keyTimes = i === 0
-      ? `0;${t1};${t2};${t3};1`
-      : `0;${t0};${t1};${t2};${t3};1`;
-    return `<text x="58" y="182" font-family="${FONT_MONO}" font-size="16" font-weight="600" fill="url(#typingGrad)" opacity="0">${esc(line)}
+    const t1 = ((i + 0.06) / typingLines.length).toFixed(4);
+    const t2 = ((i + 0.86) / typingLines.length).toFixed(4);
+    const t3 = ((i + 0.96) / typingLines.length).toFixed(4);
+    const values = i === 0 ? `0;1;1;0;0` : `0;0;1;1;0;0`;
+    const keyTimes = i === 0 ? `0;${t1};${t2};${t3};1` : `0;${t0};${t1};${t2};${t3};1`;
+    const lineEndX = Math.min(565, 62 + line.length * 9.6);
+    const cursorDur = (dur / typingLines.length).toFixed(2);
+    return `<g opacity="0">
       <animate attributeName="opacity" values="${values}" keyTimes="${keyTimes}" dur="${dur}s" repeatCount="indefinite"/>
-    </text>`;
+      <text x="58" y="182" font-family="${FONT_MONO}" font-size="16" font-weight="600" fill="url(#typingGrad)">${esc(line)}</text>
+      <rect x="${lineEndX.toFixed(1)}" y="168" width="2.5" height="17" fill="#00E5FF">
+        <animate attributeName="opacity" values="1;0;1" dur="0.8s" repeatCount="indefinite"/>
+      </rect>
+    </g>`;
   }).join('\n    ');
 
   const badges = [
@@ -184,9 +185,9 @@ function buildHero() {
   <text x="61" y="55" font-family="${FONT_MONO}" font-size="14" font-weight="700" fill="#00E5FF">&gt;_</text>
   <text x="86" y="55" font-family="${FONT_MONO}" font-size="14" font-weight="700" fill="#F8FAFC">ctrlabhi</text>
 
-  <!-- Main Heading -->
+  <!-- Main Heading (razor-sharp gradient text, no blur) -->
   <text x="44" y="114" font-family="${FONT_SANS}" font-size="38" font-weight="800" fill="#F8FAFC">Hi 👋, I'm </text>
-  <text x="246" y="114" font-family="${FONT_SANS}" font-size="38" font-weight="800" fill="url(#nameGrad)" filter="url(#softGlow)">Abhishek Kumar</text>
+  <text x="246" y="114" font-family="${FONT_SANS}" font-size="38" font-weight="800" fill="url(#nameGrad)">Abhishek Kumar</text>
 
   <!-- Subtitle -->
   <text x="44" y="146" font-family="${FONT_SANS}" font-size="15" font-weight="500" fill="#AAB4CC">Software Engineer | Founder of IntelliCore | Passionate Software Developer from India</text>
@@ -201,9 +202,6 @@ function buildHero() {
   <!-- Integrated Typing Terminal Strip -->
   <rect x="44" y="160" width="540" height="32" rx="8" fill="#0B1022" stroke="#3B82F6" stroke-opacity="0.45" stroke-width="1"/>
   ${typingSvg}
-  <rect x="372" y="168" width="2.5" height="17" fill="#00E5FF">
-    <animate attributeName="opacity" values="1;0;1" dur="0.9s" repeatCount="indefinite"/>
-  </rect>
 
   <!-- Role Badges -->
   ${badgesSvg}

@@ -112,9 +112,9 @@
   <text x="61" y="55" font-family="'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" font-size="14" font-weight="700" fill="#00E5FF">&gt;_</text>
   <text x="86" y="55" font-family="'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" font-size="14" font-weight="700" fill="#F8FAFC">ctrlabhi</text>
 
-  <!-- Main Heading -->
+  <!-- Main Heading (razor-sharp gradient text, no blur) -->
   <text x="44" y="114" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" fill="#F8FAFC">Hi 👋, I'm </text>
-  <text x="246" y="114" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" fill="url(#nameGrad)" filter="url(#softGlow)">Abhishek Kumar</text>
+  <text x="246" y="114" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" fill="url(#nameGrad)">Abhishek Kumar</text>
 
   <!-- Subtitle -->
   <text x="44" y="146" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="500" fill="#AAB4CC">Software Engineer | Founder of IntelliCore | Passionate Software Developer from India</text>
@@ -128,30 +128,55 @@
 
   <!-- Integrated Typing Terminal Strip -->
   <rect x="44" y="160" width="540" height="32" rx="8" fill="#0B1022" stroke="#3B82F6" stroke-opacity="0.45" stroke-width="1"/>
-  <text x="58" y="182" font-family="'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" font-size="16" font-weight="600" fill="url(#typingGrad)" opacity="0">Hi There! I&#39;m Abhishek Kumar
-      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.0114;0.1257;0.1400;1" dur="21s" repeatCount="indefinite"/>
-    </text>
-    <text x="58" y="182" font-family="'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" font-size="16" font-weight="600" fill="url(#typingGrad)" opacity="0">Software Engineer
-      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.1429;0.1543;0.2686;0.2829;1" dur="21s" repeatCount="indefinite"/>
-    </text>
-    <text x="58" y="182" font-family="'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" font-size="16" font-weight="600" fill="url(#typingGrad)" opacity="0">Founder of IntelliCore
-      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.2857;0.2971;0.4114;0.4257;1" dur="21s" repeatCount="indefinite"/>
-    </text>
-    <text x="58" y="182" font-family="'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" font-size="16" font-weight="600" fill="url(#typingGrad)" opacity="0">Full Stack Developer
-      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.4286;0.4400;0.5543;0.5686;1" dur="21s" repeatCount="indefinite"/>
-    </text>
-    <text x="58" y="182" font-family="'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" font-size="16" font-weight="600" fill="url(#typingGrad)" opacity="0">MERN Stack Developer
-      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.5714;0.5829;0.6971;0.7114;1" dur="21s" repeatCount="indefinite"/>
-    </text>
-    <text x="58" y="182" font-family="'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" font-size="16" font-weight="600" fill="url(#typingGrad)" opacity="0">Open Source Enthusiast
-      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.7143;0.7257;0.8400;0.8543;1" dur="21s" repeatCount="indefinite"/>
-    </text>
-    <text x="58" y="182" font-family="'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" font-size="16" font-weight="600" fill="url(#typingGrad)" opacity="0">Building Technology That Matters
-      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.8571;0.8686;0.9829;0.9971;1" dur="21s" repeatCount="indefinite"/>
-    </text>
-  <rect x="372" y="168" width="2.5" height="17" fill="#00E5FF">
-    <animate attributeName="opacity" values="1;0;1" dur="0.9s" repeatCount="indefinite"/>
-  </rect>
+  <g opacity="0">
+      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.0086;0.1229;0.1371;1" dur="21s" repeatCount="indefinite"/>
+      <text x="58" y="182" font-family="'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" font-size="16" font-weight="600" fill="url(#typingGrad)">Hi There! I&#39;m Abhishek Kumar</text>
+      <rect x="330.8" y="168" width="2.5" height="17" fill="#00E5FF">
+        <animate attributeName="opacity" values="1;0;1" dur="0.8s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.1429;0.1514;0.2657;0.2800;1" dur="21s" repeatCount="indefinite"/>
+      <text x="58" y="182" font-family="'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" font-size="16" font-weight="600" fill="url(#typingGrad)">Software Engineer</text>
+      <rect x="225.2" y="168" width="2.5" height="17" fill="#00E5FF">
+        <animate attributeName="opacity" values="1;0;1" dur="0.8s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.2857;0.2943;0.4086;0.4229;1" dur="21s" repeatCount="indefinite"/>
+      <text x="58" y="182" font-family="'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" font-size="16" font-weight="600" fill="url(#typingGrad)">Founder of IntelliCore</text>
+      <rect x="273.2" y="168" width="2.5" height="17" fill="#00E5FF">
+        <animate attributeName="opacity" values="1;0;1" dur="0.8s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.4286;0.4371;0.5514;0.5657;1" dur="21s" repeatCount="indefinite"/>
+      <text x="58" y="182" font-family="'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" font-size="16" font-weight="600" fill="url(#typingGrad)">Full Stack Developer</text>
+      <rect x="254.0" y="168" width="2.5" height="17" fill="#00E5FF">
+        <animate attributeName="opacity" values="1;0;1" dur="0.8s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.5714;0.5800;0.6943;0.7086;1" dur="21s" repeatCount="indefinite"/>
+      <text x="58" y="182" font-family="'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" font-size="16" font-weight="600" fill="url(#typingGrad)">MERN Stack Developer</text>
+      <rect x="254.0" y="168" width="2.5" height="17" fill="#00E5FF">
+        <animate attributeName="opacity" values="1;0;1" dur="0.8s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.7143;0.7229;0.8371;0.8514;1" dur="21s" repeatCount="indefinite"/>
+      <text x="58" y="182" font-family="'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" font-size="16" font-weight="600" fill="url(#typingGrad)">Open Source Enthusiast</text>
+      <rect x="273.2" y="168" width="2.5" height="17" fill="#00E5FF">
+        <animate attributeName="opacity" values="1;0;1" dur="0.8s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.8571;0.8657;0.9800;0.9943;1" dur="21s" repeatCount="indefinite"/>
+      <text x="58" y="182" font-family="'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" font-size="16" font-weight="600" fill="url(#typingGrad)">Building Technology That Matters</text>
+      <rect x="369.2" y="168" width="2.5" height="17" fill="#00E5FF">
+        <animate attributeName="opacity" values="1;0;1" dur="0.8s" repeatCount="indefinite"/>
+      </rect>
+    </g>
 
   <!-- Role Badges -->
   
