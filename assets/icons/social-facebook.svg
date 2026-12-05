@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 88" width="132" height="88" role="img" aria-label="Facebook">
+  <rect x="1" y="1" width="130" height="86" rx="14" fill="#11162B" stroke="#3B82F6" stroke-width="1.4" stroke-opacity="0.72">
+    <animate attributeName="stroke-opacity" values="0.5;1;0.5" dur="3.4s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="44" y="14" width="44" height="38" rx="10" fill="#080B16" stroke="#3B82F6" stroke-opacity="0.35" stroke-width="1"/>
+  <g transform="translate(54, 21)">
+    <path d="M12 2.04c-5.5 0-10 4.49-10 10.02 0 5 3.66 9.15 8.44 9.9v-7H7.9v-2.9h2.54V9.85c0-2.51 1.49-3.89 3.78-3.89 1.09 0 2.23.19 2.23.19v2.47h-1.26c-1.24 0-1.63.77-1.63 1.56v1.88h2.78l-.45 2.9h-2.33v7a10 10 0 0 0 8.44-9.9c0-5.53-4.5-10.02-10-10.02z" fill="#3B82F6"/>
+  </g>
+  <text x="66" y="72" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#F8FAFC">Facebook</text>
+</svg>

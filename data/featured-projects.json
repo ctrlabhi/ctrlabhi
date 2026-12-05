@@ -1,0 +1,73 @@
+{
+  "username": "ctrlabhi",
+  "updatedAt": "2026-12-05T03:34:40.755Z",
+  "sourceStatus": "live",
+  "projects": [
+    {
+      "name": "IntelliCore",
+      "url": "https://github.com/ctrlabhi/IntelliCore",
+      "homepage": null,
+      "description": "Core software engineering and digital solutions repository for IntelliCore.",
+      "language": "JavaScript",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "accent": "purple"
+    },
+    {
+      "name": "E-commerce",
+      "url": "https://github.com/ctrlabhi/E-commerce",
+      "homepage": null,
+      "description": "Mobile App Devlopment with Flutter",
+      "language": "Dart",
+      "topics": [],
+      "stars": 3,
+      "forks": 7,
+      "accent": "cyan"
+    },
+    {
+      "name": "Quiz-App",
+      "url": "https://github.com/ctrlabhi/Quiz-App",
+      "homepage": null,
+      "description": "Mobile App Devlopment with Flutter",
+      "language": "Dart",
+      "topics": [],
+      "stars": 1,
+      "forks": 0,
+      "accent": "blue"
+    },
+    {
+      "name": "Portfolio",
+      "url": "https://github.com/ctrlabhi/Portfolio",
+      "homepage": null,
+      "description": "Personal Portfolio Website",
+      "language": "HTML",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "accent": "purple"
+    },
+    {
+      "name": "Akshat-Art-Website",
+      "url": "https://github.com/ctrlabhi/Akshat-Art-Website",
+      "homepage": null,
+      "description": "Sketch Website",
+      "language": "HTML",
+      "topics": [],
+      "stars": 1,
+      "forks": 0,
+      "accent": "cyan"
+    },
+    {
+      "name": "Deribit-Using-CPP",
+      "url": "https://github.com/ctrlabhi/Deribit-Using-CPP",
+      "homepage": null,
+      "description": "A C++ command-line tool for seamless order management and trading on the Deribit TESTNET, featuring websocket integration and robust API support.",
+      "language": "C++",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "accent": "blue"
+    }
+  ]
+}

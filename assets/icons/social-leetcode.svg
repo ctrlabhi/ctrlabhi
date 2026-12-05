@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 88" width="132" height="88" role="img" aria-label="LeetCode">
+  <rect x="1" y="1" width="130" height="86" rx="14" fill="#11162B" stroke="#FFA116" stroke-width="1.4" stroke-opacity="0.72">
+    <animate attributeName="stroke-opacity" values="0.5;1;0.5" dur="3.4s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="44" y="14" width="44" height="38" rx="10" fill="#080B16" stroke="#FFA116" stroke-opacity="0.35" stroke-width="1"/>
+  <g transform="translate(54, 21)">
+    <path d="M13.48 0L7.28 6.2 5.45 4.37 3.7 6.12l3.58 3.58L15.23 1.75 13.48 0zM6.1 10.95L2 15.05l4.1 4.1 1.75-1.75-2.35-2.35 2.35-2.35-1.75-1.75zm11.8 0l-1.75 1.75 2.35 2.35-2.35 2.35 1.75 1.75 4.1-4.1-4.1-4.1zM8.5 18.5h7v2h-7v-2z" fill="#FFA116"/>
+  </g>
+  <text x="66" y="72" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#F8FAFC">LeetCode</text>
+</svg>

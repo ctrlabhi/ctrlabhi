@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 185" width="1200" height="185" role="img" aria-label="Code, Build, Innovate, Lead — Abhishek Kumar">
+  <defs>
+    <linearGradient id="ftBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080B16"/>
+      <stop offset="50%" stop-color="#0D1224"/>
+      <stop offset="100%" stop-color="#11162B"/>
+    </linearGradient>
+    <linearGradient id="ftText" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00E5FF">
+        <animate attributeName="stop-color" values="#00E5FF;#A855F7;#D946EF;#00E5FF" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#A855F7">
+        <animate attributeName="stop-color" values="#A855F7;#D946EF;#00E5FF;#A855F7" dur="6s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <linearGradient id="ftBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="50%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#00E5FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="185" rx="18" fill="url(#ftBg)"/>
+  <path fill="none" stroke="#A855F7" stroke-opacity="0.38" stroke-width="2"
+    d="M0,145 C240,105 460,175 720,130 C940,95 1080,165 1200,130">
+    <animate attributeName="d" dur="8s" repeatCount="indefinite"
+      values="M0,145 C240,105 460,175 720,130 C940,95 1080,165 1200,130;
+              M0,130 C240,170 460,105 720,148 C940,175 1080,110 1200,145;
+              M0,145 C240,105 460,175 720,130 C940,95 1080,165 1200,130"/>
+  </path>
+  <path fill="none" stroke="#00E5FF" stroke-opacity="0.3" stroke-width="1.5"
+    d="M0,162 C280,180 540,120 820,162 C1000,182 1120,135 1200,155">
+    <animate attributeName="d" dur="10s" repeatCount="indefinite"
+      values="M0,162 C280,180 540,120 820,162 C1000,182 1120,135 1200,155;
+              M0,150 C280,125 540,178 820,140 C1000,125 1120,170 1200,148;
+              M0,162 C280,180 540,120 820,162 C1000,182 1120,135 1200,155"/>
+  </path>
+
+  <circle cx="150" cy="48" r="2.5" fill="#00E5FF" opacity="0.7">
+    <animateTransform attributeName="transform" type="translate" values="0,0; 6,-8; 0,0" dur="4.2s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1050" cy="52" r="2.5" fill="#D946EF" opacity="0.7">
+    <animateTransform attributeName="transform" type="translate" values="0,0; -8,-8; 0,0" dur="4.8s" repeatCount="indefinite"/>
+  </circle>
+
+  <text x="600" y="64" text-anchor="middle" font-family="'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" font-size="22" font-weight="800" fill="url(#ftText)">&lt;/&gt;  Code • Build • Innovate • Lead  &lt;/&gt;</text>
+  <text x="600" y="96" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#AAB4CC">Building the Future, One Line of Code at a Time.</text>
+  <text x="600" y="136" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#F8FAFC">Designed &amp; Developed by Abhishek Kumar  ·  <tspan fill="#FFD700">Founder of IntelliCore</tspan></text>
+
+  <rect x="1" y="1" width="1198" height="183" rx="17" fill="none" stroke="url(#ftBorder)" stroke-width="1.6"/>
+</svg>
