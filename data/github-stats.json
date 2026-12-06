@@ -1,60 +1,56 @@
 {
   "username": "ctrlabhi",
-  "updatedAt": "2026-12-05T03:34:40.099Z",
+  "updatedAt": "2026-12-06T10:44:33.846Z",
   "sourceStatus": "live",
   "stats": {
-    "totalRepositories": 37,
-    "ownRepositories": 31,
+    "totalRepositories": 38,
+    "ownRepositories": 32,
     "stars": 6,
     "forks": 7,
     "followers": 14,
     "following": 14,
-    "commits": 394,
+    "commits": 425,
     "pullRequests": 8,
     "issues": 1
   },
   "streak": {
-    "currentStreak": 0,
+    "currentStreak": 2,
     "longestStreak": 5,
-    "totalContributions": 200
+    "totalContributions": 232
   },
   "languages": [
     {
       "name": "JavaScript",
-      "bytes": 139591153,
-      "percent": 86.6,
+      "bytes": 140555028,
+      "percent": 56.8,
       "color": "#F7DF1E"
+    },
+    {
+      "name": "HTML",
+      "bytes": 88813963,
+      "percent": 35.9,
+      "color": "#E34F26"
     },
     {
       "name": "C++",
       "bytes": 4950243,
-      "percent": 3.1,
+      "percent": 2,
       "color": "#00599C"
     },
     {
       "name": "Java",
       "bytes": 3972933,
-      "percent": 2.5,
+      "percent": 1.6,
       "color": "#F89820"
     },
     {
-      "name": "HTML",
-      "bytes": 3638960,
-      "percent": 2.3,
-      "color": "#E34F26"
-    },
-    {
       "name": "Other",
-      "bytes": 9115314,
-      "percent": 5.7,
+      "bytes": 9304916,
+      "percent": 3.8,
       "color": "#94A3B8"
     }
   ],
   "calendarDays": [
-    {
-      "date": "2025-12-07",
-      "level": 0
-    },
     {
       "date": "2025-12-08",
       "level": 0
@@ -1485,11 +1481,11 @@
     },
     {
       "date": "2026-11-30",
-      "level": 0
+      "level": 1
     },
     {
       "date": "2026-12-01",
-      "level": 0
+      "level": 1
     },
     {
       "date": "2026-12-02",
@@ -1505,7 +1501,11 @@
     },
     {
       "date": "2026-12-05",
-      "level": 0
+      "level": 1
+    },
+    {
+      "date": "2026-12-06",
+      "level": 3
     }
   ]
 }
