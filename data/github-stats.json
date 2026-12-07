@@ -1,6 +1,6 @@
 {
   "username": "ctrlabhi",
-  "updatedAt": "2026-12-06T10:44:33.846Z",
+  "updatedAt": "2026-12-07T11:57:09.880Z",
   "sourceStatus": "live",
   "stats": {
     "totalRepositories": 38,
@@ -9,26 +9,26 @@
     "forks": 7,
     "followers": 14,
     "following": 14,
-    "commits": 425,
+    "commits": 442,
     "pullRequests": 8,
     "issues": 1
   },
   "streak": {
-    "currentStreak": 2,
+    "currentStreak": 3,
     "longestStreak": 5,
-    "totalContributions": 232
+    "totalContributions": 249
   },
   "languages": [
     {
       "name": "JavaScript",
-      "bytes": 140555028,
-      "percent": 56.8,
+      "bytes": 140771177,
+      "percent": 57.3,
       "color": "#F7DF1E"
     },
     {
       "name": "HTML",
-      "bytes": 88813963,
-      "percent": 35.9,
+      "bytes": 86582071,
+      "percent": 35.2,
       "color": "#E34F26"
     },
     {
@@ -45,16 +45,12 @@
     },
     {
       "name": "Other",
-      "bytes": 9304916,
+      "bytes": 9348029,
       "percent": 3.8,
       "color": "#94A3B8"
     }
   ],
   "calendarDays": [
-    {
-      "date": "2025-12-08",
-      "level": 0
-    },
     {
       "date": "2025-12-09",
       "level": 0
@@ -1505,7 +1501,11 @@
     },
     {
       "date": "2026-12-06",
-      "level": 3
+      "level": 4
+    },
+    {
+      "date": "2026-12-07",
+      "level": 2
     }
   ]
 }
