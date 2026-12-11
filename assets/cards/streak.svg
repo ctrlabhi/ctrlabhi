@@ -11,7 +11,7 @@
   </defs>
   <rect width="385" height="250" rx="18" fill="#11162B"/>
   <text x="22" y="38" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#F8FAFC">🔥 Streak Stats</text>
-  <text x="363" y="38" text-anchor="end" font-family="'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" font-size="10.5" fill="#AAB4CC">Updated 2026-12-10</text>
+  <text x="363" y="38" text-anchor="end" font-family="'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace" font-size="10.5" fill="#AAB4CC">Updated 2026-12-11</text>
   <line x1="22" y1="52" x2="363" y2="52" stroke="#D946EF" stroke-opacity="0.3" stroke-width="1"/>
 
   <!-- Left: Current Streak -->
