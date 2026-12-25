@@ -1,6 +1,6 @@
 {
   "username": "ctrlabhi",
-  "updatedAt": "2026-12-24T09:11:29.654Z",
+  "updatedAt": "2026-12-25T09:22:45.292Z",
   "sourceStatus": "live",
   "stats": {
     "totalRepositories": 38,
@@ -51,10 +51,6 @@
     }
   ],
   "calendarDays": [
-    {
-      "date": "2025-12-26",
-      "level": 0
-    },
     {
       "date": "2025-12-27",
       "level": 0
@@ -1505,6 +1501,10 @@
     },
     {
       "date": "2026-12-24",
+      "level": 0
+    },
+    {
+      "date": "2026-12-25",
       "level": 0
     }
   ]
