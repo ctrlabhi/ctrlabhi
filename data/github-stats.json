@@ -1,6 +1,6 @@
 {
   "username": "ctrlabhi",
-  "updatedAt": "2026-12-28T10:11:40.449Z",
+  "updatedAt": "2026-12-29T09:54:06.509Z",
   "sourceStatus": "live",
   "stats": {
     "totalRepositories": 40,
@@ -14,7 +14,7 @@
     "issues": 1
   },
   "streak": {
-    "currentStreak": 1,
+    "currentStreak": 0,
     "longestStreak": 5,
     "totalContributions": 207
   },
@@ -51,10 +51,6 @@
     }
   ],
   "calendarDays": [
-    {
-      "date": "2025-12-30",
-      "level": 0
-    },
     {
       "date": "2025-12-31",
       "level": 0
@@ -1505,6 +1501,10 @@
     },
     {
       "date": "2026-12-28",
+      "level": 0
+    },
+    {
+      "date": "2026-12-29",
       "level": 0
     }
   ]
